@@ -1,7 +1,7 @@
 /* ===== Supabase settings: paste YOUR values (Project Settings > API) =====
    Use the Project URL and the anon / publishable key ONLY. Never put a service_role or secret key in this file. */
-var SUPABASE_URL='YOUR_SUPABASE_PROJECT_URL';
-var SUPABASE_ANON_KEY='YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY';
+var SUPABASE_URL='https://eazqyorcscucibpbqhpg.supabase.co/rest/v1/';
+var SUPABASE_ANON_KEY='sb_publishable_sGzmv5i0QcRlxK6ooqMgEQ_LtEX2Gdj';
 
 var ROLE={B:'Batter',W:'Wicketkeeper',A:'All-rounder',P:'Bowler'};
 var TEAMS=[["CSK","Chennai Super Kings","#F2C300","#1A1400"],["MI","Mumbai Indians","#0B4EA2","#fff"],["RCB","Royal Challengers","#D3202A","#fff"],["KKR","Kolkata Knight Riders","#4B2E83","#fff"],["DC","Delhi Capitals","#3A8DDE","#06223F"],["SRH","Sunrisers Hyderabad","#F26A21","#1A0A00"],["RR","Rajasthan Royals","#E83E8C","#fff"],["PBKS","Punjab Kings","#8C1D3A","#fff"],["GT","Gujarat Titans","#1C2F4A","#fff"],["LSG","Lucknow Super Giants","#00A6B5","#00262B"]];
