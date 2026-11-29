@@ -1,6 +1,6 @@
 /* ===== Supabase settings: paste YOUR values (Project Settings > API) =====
    Use the Project URL and the anon / publishable key ONLY. Never put a service_role or secret key in this file. */
-var SUPABASE_URL='https://eazqyorcscucibpbqhpg.supabase.co';
+var SUPABASE_URL='https://eazqyorcscucibpbqhpg.supabase';
 var SUPABASE_ANON_KEY='sb_publishable_sGzmv5i0QcRlxK6ooqMgEQ_LtEX2Gdj';
 
 var ROLE={B:'Batter',W:'Wicketkeeper',A:'All-rounder',P:'Bowler'};
